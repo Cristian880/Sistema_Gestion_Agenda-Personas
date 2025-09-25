@@ -1,0 +1,12 @@
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.csproj.AssemblyReference.cache
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.Properties.Resources.resources
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.UI_AgendaElectronica.resources
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.csproj.GenerateResource.cache
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.csproj.CoreCompileInputs.cache
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\bin\Debug\Gestor_Agenda_Electronica.exe.config
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\bin\Debug\Gestor_Agenda_Electronica.exe
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\bin\Debug\Gestor_Agenda_Electronica.pdb
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.exe
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.pdb
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.BusquedaDePersonas.resources
+C:\Users\Windows\Downloads\ProyectosProgramcionItla\C#\Gestor_Agenda_Electronica\obj\Debug\Gestor_Agenda_Electronica.exe.config
